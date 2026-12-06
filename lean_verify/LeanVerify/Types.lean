@@ -1,12 +1,6 @@
+-- Grounded in peter-shor-ai (sources/launchpad_token.move, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=SHOR)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def peter_shor_aiInitialPrice : Nat := 100000
+def peter_shor_aiSlope : Nat := 10
+def peter_shor_aiDecimals : Nat := 9
 end LeanVerify
